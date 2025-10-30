@@ -22,7 +22,7 @@ public abstract Asset {
     public void setOriginalCost(double originalCost) { this.originalCost = originalCost; }
 
 
-    public abstract getValue() {
+    public abstract getValue(){
         return originalCost;
     }
 }
